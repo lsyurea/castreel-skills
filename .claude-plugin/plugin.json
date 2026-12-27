@@ -1,0 +1,8 @@
+{
+  "name": "castreel",
+  "description": "Make and publish AI-narrated Shorts and podcasts with your own Castreel account.",
+  "version": "1.0.0",
+  "homepage": "https://shorts.leesiyuan.com/skills",
+  "repository": "https://github.com/lsyurea/castreel-skills",
+  "license": "MIT"
+}

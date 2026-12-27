@@ -1,0 +1,27 @@
+{
+  "name": "castreel-skills",
+  "owner": {
+    "name": "Castreel",
+    "url": "https://shorts.leesiyuan.com"
+  },
+  "metadata": {
+    "description": "Make Shorts and podcasts with Castreel, and market them with Corey Haines' Marketing Skills."
+  },
+  "plugins": [
+    {
+      "name": "castreel",
+      "description": "Make and publish AI-narrated Shorts and podcasts with your own Castreel account.",
+      "source": "./"
+    },
+    {
+      "name": "marketing-skills",
+      "description": "Marketing Skills by Corey Haines: social posts, copywriting, SEO, launches, and more. Installed from the author's repository.",
+      "source": {
+        "source": "github",
+        "repo": "coreyhaines31/marketingskills"
+      },
+      "homepage": "https://github.com/coreyhaines31/marketingskills",
+      "license": "MIT"
+    }
+  ]
+}
